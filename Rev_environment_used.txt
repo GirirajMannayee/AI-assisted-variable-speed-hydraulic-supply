@@ -1,0 +1,8 @@
+Python 3.13.18
+numpy 2.5.3
+pandas 3.0.5
+scipy 1.18.1
+sklearn 1.9.1
+xgboost 3.4.1
+matplotlib 3.11.2
+CPU Intel(R) Xeon(R) Processor @ 2.30GHz, 2 logical cores
