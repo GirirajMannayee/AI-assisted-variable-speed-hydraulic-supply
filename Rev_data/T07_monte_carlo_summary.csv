@@ -1,0 +1,8 @@
+output,median,p5,p95
+hydraulic_kW,12.5,12.23,12.77
+shaft_kW,16.08,15.15,17.07
+electrical_kW,17.9,16.84,19.03
+torque_Nm,109.31,104.53,114.34
+required_speed_rpm,1404.84,1345.56,1464.49
+flow_margin_L_min,3.8,1.42,6.22
+motor_loading_pct,86.91,81.87,92.27

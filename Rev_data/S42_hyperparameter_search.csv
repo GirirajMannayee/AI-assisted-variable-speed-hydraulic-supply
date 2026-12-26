@@ -1,0 +1,33 @@
+model,setting,validation_RMSE_kW,selected
+Random Forest,leaf=1; feat=1.0,0.22448,False
+Random Forest,leaf=1; feat=0.5,0.21837,True
+Random Forest,leaf=3; feat=1.0,0.22569,False
+Random Forest,leaf=3; feat=0.5,0.23147,False
+Random Forest,leaf=5; feat=1.0,0.22976,False
+Random Forest,leaf=5; feat=0.5,0.24072,False
+Random Forest,leaf=10; feat=1.0,0.24059,False
+Random Forest,leaf=10; feat=0.5,0.25015,False
+XGBoost,n=200; d=3; lr=0.04,0.2678,False
+XGBoost,n=200; d=3; lr=0.1,0.25493,False
+XGBoost,n=200; d=5; lr=0.04,0.23382,False
+XGBoost,n=200; d=5; lr=0.1,0.2174,False
+XGBoost,n=200; d=7; lr=0.04,0.24571,False
+XGBoost,n=200; d=7; lr=0.1,0.24857,False
+XGBoost,n=400; d=3; lr=0.04,0.23977,False
+XGBoost,n=400; d=3; lr=0.1,0.23243,False
+XGBoost,n=400; d=5; lr=0.04,0.22083,False
+XGBoost,n=400; d=5; lr=0.1,0.20843,False
+XGBoost,n=400; d=7; lr=0.04,0.23938,False
+XGBoost,n=400; d=7; lr=0.1,0.24595,False
+XGBoost,n=800; d=3; lr=0.04,0.22008,False
+XGBoost,n=800; d=3; lr=0.1,0.21692,False
+XGBoost,n=800; d=5; lr=0.04,0.21104,False
+XGBoost,n=800; d=5; lr=0.1,0.20337,True
+XGBoost,n=800; d=7; lr=0.04,0.23592,False
+XGBoost,n=800; d=7; lr=0.1,0.24419,False
+Multilayer perceptron,"h=(32, 32); a=0.0001",0.19396,False
+Multilayer perceptron,"h=(32, 32); a=0.01",0.19378,False
+Multilayer perceptron,"h=(64, 64); a=0.0001",0.17232,True
+Multilayer perceptron,"h=(64, 64); a=0.01",0.17857,False
+Multilayer perceptron,"h=(128, 64); a=0.0001",0.17321,False
+Multilayer perceptron,"h=(128, 64); a=0.01",0.18009,False

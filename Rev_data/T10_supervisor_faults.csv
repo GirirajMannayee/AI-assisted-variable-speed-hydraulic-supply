@@ -1,0 +1,22 @@
+fault,supervisor,detection_s,p_min,p_max,p_rmse,delivered_pct,energy_kWh
+S2 reference (no AI),-,,64.94974,114.75007,3.38195,99.67653,0.04956
+S2 with demand sensor stuck at 25 L/min (no AI),-,,43.32509,112.25068,32.38455,82.54464,0.03154
+S2 with the late step (no AI),-,,64.77429,114.75007,3.41707,99.66563,0.04805
+None (healthy proposals),off,,79.61308,112.8695,2.14549,99.80991,0.04962
+None (healthy proposals),on,,79.61308,112.8695,2.14549,99.80991,0.04962
+"Out-of-range command (3,000 rpm), 8-11 s",off,,79.41093,112.8695,3.62846,99.42611,0.04952
+"Out-of-range command (3,000 rpm), 8-11 s",on,0.0,79.61308,112.8695,2.14549,99.80991,0.04962
+"Invalid number (NaN), 8-11 s",off,,30.99428,112.8695,26.70093,90.9984,0.0428
+"Invalid number (NaN), 8-11 s",on,0.0,79.61308,112.8695,2.14549,99.80991,0.04962
+Frozen proposal from 4 s,off,,43.0272,112.12581,33.26839,81.9512,0.03099
+Frozen proposal from 4 s,on,0.05,64.95192,114.75007,3.38269,99.67565,0.04956
+Proposal delayed by 0.5 s,off,,43.5227,115.9425,8.87797,98.82341,0.05011
+Proposal delayed by 0.5 s,on,0.0,64.94974,114.75007,3.38195,99.67653,0.04956
+"Plausible but wrong (25 L/min forecast), 8-11 s",off,,53.0385,112.8695,17.92522,94.5866,0.04507
+"Plausible but wrong (25 L/min forecast), 8-11 s",on,0.25,53.86772,112.8695,5.38106,99.34617,0.04931
+"Oscillating proposal (+/-300 rpm, 1 Hz), 8-11 s",off,,71.86089,112.8695,6.84578,98.76065,0.04928
+"Oscillating proposal (+/-300 rpm, 1 Hz), 8-11 s",on,0.25,79.61176,112.8695,2.55189,99.69936,0.04959
+Out-of-domain cycle: step 1 s later than learned,off,,83.23309,114.97083,4.50476,99.36445,0.04908
+Out-of-domain cycle: step 1 s later than learned,on,0.25,62.17719,114.75007,4.18112,99.5848,0.04832
+Demand sensor stuck at 25 L/min from 4 s,off,,50.12518,112.87087,32.19463,82.68755,0.0317
+Demand sensor stuck at 25 L/min from 4 s,on,,50.12518,112.87087,32.19463,82.68755,0.0317

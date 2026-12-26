@@ -1,0 +1,8 @@
+forecaster,validation_closed_loop_pressure_RMSE_bar
+S2,4.1483
+Random Forest | probability,3.6696
+Random Forest | threshold,3.6019
+XGBoost | probability,3.6443
+XGBoost | threshold,3.603
+Multilayer perceptron (32-32) | probability,3.6537
+Multilayer perceptron (32-32) | threshold,3.6079

@@ -1,0 +1,4 @@
+forecaster,latency_median_ms,latency_p95_ms
+Random Forest,22.496,23.106
+XGBoost,0.104,0.18
+Multilayer perceptron (32-32),0.156,0.201

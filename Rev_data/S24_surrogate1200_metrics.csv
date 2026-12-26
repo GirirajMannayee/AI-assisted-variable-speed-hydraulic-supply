@@ -1,0 +1,2 @@
+dataset,split,R2,RMSE_kW,MAE_kW
+Model-generated operating scenarios,960 train / 240 test; grouped by scenario,0.9979,0.1502,0.1102

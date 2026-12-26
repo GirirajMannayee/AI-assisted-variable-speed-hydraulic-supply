@@ -1,0 +1,8 @@
+feature,importance_mean_dR2,importance_sd
+pump_speed_rpm,0.719,0.0126
+pressure_setpoint_bar,0.4557,0.0099
+actuator_flow_L_min,0.0329,0.0008
+pressure_P1_bar,0.0044,0.0001
+line_drop_bar,0.0012,0.0
+oil_temp_C,0.0001,0.0
+load_pct,0.0001,0.0

@@ -1,0 +1,6 @@
+check,value
+"flow margin > 0 at 1,500 rpm (%)",99.61
+torque > 120.2 N·m (%),0.01
+shaft power > 18.5 kW (%),0.01
+samples with shaft power > electrical input,0.0
+samples with hydraulic > shaft power,0.0

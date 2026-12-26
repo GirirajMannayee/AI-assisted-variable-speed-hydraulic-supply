@@ -1,0 +1,8 @@
+model,test_R2,RMSE_kW,MAE_kW,bias_kW,validation_R2,latency_median_ms,latency_p95_ms
+Random Forest,0.997631,0.209457,0.163456,-0.028213,0.996631,43.493868,44.10542
+XGBoost,0.998167,0.184244,0.146457,-0.031052,0.997078,0.709525,0.783675
+Multilayer perceptron,0.998436,0.170189,0.132556,0.027891,0.997902,0.494675,0.566585
+"Linear regression, 7 features",0.967944,0.77044,0.584388,-0.168991,0.959393,,
+"One coefficient, (p + dp) n",0.99803,0.190973,0.148632,-0.020737,0.997216,,
+"Three coefficients, loss-model terms",0.999227,0.119665,0.095142,-0.003353,0.998948,,
+Mean predictor (reference),-0.004296,4.31237,3.602591,-0.282047,-0.000827,,

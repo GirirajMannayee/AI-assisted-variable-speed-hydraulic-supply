@@ -1,0 +1,6 @@
+forecaster,demand_RMSE_L_min,Brier_score
+Persistence (used by S2),4.8962,0.0642
+Repeat rule,4.0238,0.04
+Random Forest,3.2899,0.0272
+XGBoost,3.26,0.0266
+Multilayer perceptron (32-32),3.2768,0.0269

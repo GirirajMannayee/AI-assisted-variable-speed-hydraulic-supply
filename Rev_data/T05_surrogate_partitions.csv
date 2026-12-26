@@ -1,0 +1,4 @@
+partition,scenarios,rows
+train,420,16800
+validation,90,3600
+test,90,3600

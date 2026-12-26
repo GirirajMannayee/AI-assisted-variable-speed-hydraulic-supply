@@ -1,0 +1,5 @@
+quantity,mean,ci95_low,ci95_high
+S3-S2 pressure RMSE (bar),-0.67011,-0.86213,-0.47809
+S3-S2 energy (%),-0.106,-0.1781,-0.03389
+S3-rule pressure RMSE (bar),-0.01001,-0.05939,0.03936
+S2 saving vs S1 (%),46.08478,43.71039,48.45917

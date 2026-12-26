@@ -1,0 +1,7 @@
+schedule,mode,load_flow_end1,load_flow_end2,load_flow_end3,p_min,p_max,p_rmse,delivered_pct,energy_Wh
+Analytical flow-matched,open loop,25.0,50.0,25.0,62.6787,114.7975,4.0829,99.6592,49.6177
+Analytical flow-matched,with PI trim,25.0,50.0,24.999,64.8147,114.7523,3.403,99.707,49.5792
+GA,open loop,25.0,50.0,25.0,62.821,114.8021,4.0935,99.6616,49.7465
+GA,with PI trim,25.0,50.0,24.999,64.8111,114.7525,3.402,99.707,49.5796
+Schedule of the original submission,open loop,23.2081,50.0,23.2081,55.8235,115.1144,11.5373,97.4283,48.5771
+Schedule of the original submission,with PI trim,24.999,50.0,24.9977,65.7157,114.6418,4.1126,99.5192,49.4125

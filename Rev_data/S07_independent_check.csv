@@ -1,0 +1,13 @@
+case,metric,repository_model,independent_model,difference
+S1,energy_Wh,79.695,79.6914,-0.0036
+S1,pressure_RMSE_bar,14.4459,14.4451,-0.0008
+S1,min_pressure_bar,100.0116,100.0,-0.0116
+S1,max_pressure_bar,117.2601,117.2601,-0.0
+S2,energy_Wh,49.5792,49.5792,-0.0
+S2,pressure_RMSE_bar,3.403,3.425,0.0221
+S2,min_pressure_bar,64.8147,64.6667,-0.148
+S2,max_pressure_bar,114.7523,114.8213,0.069
+Perfect 0.10 s lead,energy_Wh,49.6324,49.6327,0.0002
+Perfect 0.10 s lead,pressure_RMSE_bar,2.1746,2.1799,0.0053
+Perfect 0.10 s lead,min_pressure_bar,76.7519,77.0116,0.2597
+Perfect 0.10 s lead,max_pressure_bar,113.0841,113.0775,-0.0065

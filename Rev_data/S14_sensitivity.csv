@@ -1,0 +1,6 @@
+parameter,levels,Pel_low_kW,Pel_high_kW,speed_low_rpm,speed_high_rpm,torque_low_Nm,torque_high_Nm
+Pressure demand,50 / 150 bar,3.82,11.38,805.0,905.0,40.68,107.82
+Flow demand,10 / 50 L/min,3.01,11.97,355.0,1355.0,72.75,75.75
+Pump leakage coefficient,0.03 / 0.05 L/min per bar,7.17,7.64,828.75,881.25,74.17,74.33
+Oil temperature via leakage,30 / 70 °C,7.21,7.68,834.0,886.5,74.19,74.35
+Line pressure loss,2 / 8 bar,7.18,7.63,852.0,858.0,72.24,76.27

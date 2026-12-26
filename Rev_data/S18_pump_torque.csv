@@ -1,0 +1,6 @@
+diff_pressure_bar,torque_at_1500rpm_Nm,share_of_motor_torque_pct
+50,39.42,32.8
+75,56.13,46.71
+100,72.85,60.61
+125,89.56,74.52
+150,106.27,88.43

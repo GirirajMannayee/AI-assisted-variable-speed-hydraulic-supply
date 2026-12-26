@@ -1,0 +1,14 @@
+quantity,value
+hydraulic (kW),12.5
+speed (rpm),1400.0
+eta_v,0.893
+eta_hm,0.901
+torque (N·m),105.968
+shaft (kW),15.536
+electrical (kW),17.296
+loss (kW),4.796
+chain efficiency,0.723
+delivery at 1500 rpm (L/min),54.0
+motor loading (%),83.977
+motor torque (N·m),120.178
+"pressure at torque limit, 1470 rpm (bar)",170.945

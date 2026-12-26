@@ -1,0 +1,8 @@
+parameter,value,unit
+Cap-end piston area,0.005026548245743669,m2
+Rod-side annular area,0.0034361169648638363,m2
+Extension force at 150 bar,75.39822368615503,kN
+Retraction force at 150 bar,51.54175447295754,kN
+Extension velocity at 50 L/min,165.78639905405765,mm/s
+Retraction velocity at 50 L/min,242.52181804479292,mm/s
+Ideal 300 mm extension time at 50 L/min,1.8095573684677209,s

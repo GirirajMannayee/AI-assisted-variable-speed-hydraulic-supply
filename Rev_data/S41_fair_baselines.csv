@@ -1,0 +1,21 @@
+cycle,constant_speed_supply,energy_with_drive_Wh,energy_direct_on_line_Wh,energy_S2_Wh,saving_S2_vs_with_drive_pct,saving_S2_vs_direct_on_line_pct
+"25-50-25 L/min, 100 bar","Fixed pump, regulating valve at 1.10 x set-point (S1)",79.974,77.575,49.659,37.906,35.986
+"25-50-25 L/min, 100 bar","Fixed pump, ideal relief at set-point",70.773,68.649,49.659,29.833,27.663
+"25-50-25 L/min, 100 bar",Fixed pump with accumulator and unloading valve,54.141,52.517,49.659,8.278,5.441
+"25-50-25 L/min, 100 bar","Pressure-compensated pump, loss case A",52.047,50.486,49.659,4.588,1.638
+"25-50-25 L/min, 100 bar","Pressure-compensated pump, loss case B",52.939,51.351,49.659,6.195,3.294
+"25-50-25 L/min, 125 bar","Fixed pump, regulating valve at 1.10 x set-point (S1)",97.64,94.71,62.844,35.637,33.646
+"25-50-25 L/min, 125 bar","Fixed pump, ideal relief at set-point",87.008,84.398,62.844,27.772,25.538
+"25-50-25 L/min, 125 bar",Fixed pump with accumulator and unloading valve,67.219,65.202,62.844,6.508,3.617
+"25-50-25 L/min, 125 bar","Pressure-compensated pump, loss case A",65.09,63.137,62.844,3.45,0.464
+"25-50-25 L/min, 125 bar","Pressure-compensated pump, loss case B",66.134,64.15,62.844,4.974,2.035
+"15-40-30-20 L/min, 100 bar","Fixed pump, regulating valve at 1.10 x set-point (S1)",81.902,79.445,35.226,56.99,55.66
+"15-40-30-20 L/min, 100 bar","Fixed pump, ideal relief at set-point",70.773,68.649,35.226,50.227,48.688
+"15-40-30-20 L/min, 100 bar",Fixed pump with accumulator and unloading valve,40.175,38.969,35.226,12.319,9.607
+"15-40-30-20 L/min, 100 bar","Pressure-compensated pump, loss case A",39.059,37.887,35.226,9.814,7.024
+"15-40-30-20 L/min, 100 bar","Pressure-compensated pump, loss case B",40.569,39.352,35.226,13.171,10.485
+"10-20-10 L/min, 100 bar","Fixed pump, regulating valve at 1.10 x set-point (S1)",83.588,81.08,22.881,72.627,71.78
+"10-20-10 L/min, 100 bar","Fixed pump, ideal relief at set-point",70.773,68.649,22.881,67.67,66.67
+"10-20-10 L/min, 100 bar",Fixed pump with accumulator and unloading valve,27.954,27.116,22.881,18.149,15.618
+"10-20-10 L/min, 100 bar","Pressure-compensated pump, loss case A",27.694,26.863,22.881,17.379,14.823
+"10-20-10 L/min, 100 bar","Pressure-compensated pump, loss case B",29.745,28.853,22.881,23.077,20.698
